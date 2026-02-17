@@ -1,0 +1,41 @@
+/* Your CSS goes here! */
+#home{
+    background-color:brown;
+} 
+
+#sky{
+    max-width: 100%; 
+    height: auto;
+    border: 2px solid black;
+}
+
+#myFrame{
+    border: 2px solid black;
+    max-width: 100%; 
+    height: auto;
+}
+
+#work{
+    background-color: rgb(244, 244, 105);
+}
+
+header{
+    background-color:rgb(64, 61, 61)
+}
+h1{
+    font-weight: 60;
+}
+/*combine below into a class*/
+
+p{
+    color: gray;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+li{
+    color: grey;
+    font-family: 'Times New Roman', Times, serif;
+}
+a{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
